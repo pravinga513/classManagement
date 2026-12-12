@@ -6,13 +6,13 @@ The application provides students with a centralized place to view their weekly 
 
 Developed as an academic team project by **Pravin Gaikwad and Abhay Mourya** at S. M. Joshi College, Hadapsar.
 
-> **Project status:** Academic demonstration project. The application is available as a live demo but is not currently used as an official college management system.
+> **Project Status:** Academic demonstration project. The application is available as a live demo but is not currently used as an official college management system.
 
-## Live Demo & Repository
+## Project Links
 
 - **Live Demo:** [smj.pg513.in](https://smj.pg513.in/)
 - **GitHub Repository:** [classManagement](https://github.com/pravinga513/classManagement)
-- **Portfolio:** [pg513.in](https://portfolio.pg513.in/)
+- **Developer Portfolio:** [portfolio.pg513.in](https://portfolio.pg513.in/)
 
 ## Application Preview
 
@@ -36,38 +36,36 @@ The teacher dashboard provides an interface for managing timetable and academic 
 
 ### Teacher Login
 
-Authentication interface for accessing the teacher management area.
+The login interface provides access to the teacher management area.
 
 ![Teacher login](assets/screenshots/teacher-login.png)
 
 ### Notifications
 
-Notification interface for keeping users informed about timetable and academic event updates.
+The notification interface helps keep users informed about timetable and academic event updates.
 
 ![Notifications](assets/screenshots/notifications.png)
 
 ### Database Structure
 
-The application uses Google Sheets as its data storage layer, with separate worksheets for administrators, teachers, timetables and events.
+Google Sheets is used as the application's data storage layer, with separate worksheets for administrators, teachers, timetables and events.
 
 ![Google Sheets database structure](assets/screenshots/database-structure.png)
 
-*The database screenshot should contain demonstration data only. Do not publish real passwords, personal information or credentials.*
+*The database screenshot should contain demonstration data only. Never publish real passwords, personal information or credentials.*
 
 ## Key Features
 
-Based on the project presentation and application screens, Scheduler includes the following areas:
-
-- **Interactive Timetable** — weekly class schedule with day-wise navigation.
-- **Faculty Information** — access to teacher information associated with the academic schedule.
-- **Academic Events** — view upcoming events and important academic activities.
-- **Event Filtering** — explore events by relevant categories, subjects or dates.
-- **Teacher Authentication** — login interface for authorized management access.
-- **Timetable Management** — manage class timetable entries through the teacher interface.
-- **Event Management** — add and manage academic event information.
-- **Push Notifications** — notifications for relevant timetable and event updates using OneSignal.
-- **Responsive Interface** — designed for use on desktop and mobile devices.
-- **Installable Web Application** — designed to provide an app-like experience.
+- **Interactive Timetable** — Weekly class schedule with day-wise navigation.
+- **Faculty Information** — Access to teacher information associated with the academic schedule.
+- **Academic Events** — View upcoming events and important academic activities.
+- **Event Filtering** — Explore events by relevant categories, subjects or dates.
+- **Teacher Authentication** — Login interface for accessing the management area.
+- **Timetable Management** — Manage class timetable entries through the teacher interface.
+- **Event Management** — Add and manage academic event information.
+- **Push Notifications** — Notifications for relevant timetable and event updates using OneSignal.
+- **Responsive Interface** — Designed for use on desktop and mobile devices.
+- **Installable Web Application** — Designed to provide an app-like experience.
 
 ## Technology Stack
 
@@ -77,9 +75,9 @@ Based on the project presentation and application screens, Scheduler includes th
 | Styling | CSS |
 | Client-side functionality | JavaScript |
 | Backend | Google Apps Script |
-| Data storage | Google Sheets |
-| Push notifications | OneSignal |
-| Application type | Web Application |
+| Data Storage | Google Sheets |
+| Push Notifications | OneSignal |
+| Application Type | Web Application |
 
 ## Data Structure
 
@@ -107,7 +105,7 @@ The application follows a web-based architecture:
                       |
                       v
              Google Apps Script
-                 Backend
+                  Backend
                       |
                       v
                Google Sheets
@@ -132,7 +130,7 @@ The project provided practical experience in frontend development, backend integ
 
 ## Development Team
 
-**Pravin Gaikwad** and **Abhay Mourya**
+**Pravin Gaikwad and Abhay Mourya**
 
 Developed as a collaborative academic project at **S. M. Joshi College, Hadapsar**.
 
@@ -144,7 +142,7 @@ Developed as a collaborative academic project at **S. M. Joshi College, Hadapsar
 | Project Type | Academic Team Project |
 | Application | Class Timetable & Event Management System |
 | Institution | S. M. Joshi College, Hadapsar |
-| Development | Pravin Gaikwad & Abhay Mourya |
+| Development Team | Pravin Gaikwad & Abhay Mourya |
 | Deployment | Demonstration |
 | Current Usage | Not in production |
 
