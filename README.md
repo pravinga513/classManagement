@@ -2,18 +2,21 @@
 
 A web-based class scheduling and event management platform designed to simplify academic coordination between students and teachers.
 
-Scheduler provides students with a centralised interface to view their weekly class timetable, check upcoming academic events, and receive browser push notifications for important updates. Teachers can access a dedicated dashboard to manage timetable entries and publish academic events.
+**Scheduler** provides students with a centralised interface to view weekly class timetables, check upcoming academic events and receive browser push notifications. Teachers can use a dedicated dashboard to manage timetable entries and publish academic announcements.
 
-**Developed as an academic project at S. M. Joshi College, Hadapsar.**
+Developed as a collaborative academic project at **S. M. Joshi College, Hadapsar**.
 
-<p align="center">
-  <img src="assets/screenshots/timetable.png" width="85%" alt="Scheduler Timetable Dashboard">
-</p>
+\<p align="center">
+&#x20; \<img src="assets/screenshots/timetable.png" width="90%" alt="Scheduler Student Dashboard">
+\</p>
 
-<p align="center">
-  <a href="https://smj.pg513.in/">Live Demo</a> •
-  <a href="https://github.com/pravinga513/classManagement">Source Code</a>
-</p>
+\<p align="center">
+&#x20; \<a href="[https://smj.pg513.in/](https://smj.pg513.in/)">Live Demo\</a> •
+&#x20; \<a href="[https://github.com/pravinga513/classManagement](https://github.com/pravinga513/classManagement)">GitHub Repository\</a> •
+&#x20; \<a href="[https://portfolio.pg513.in/](https://portfolio.pg513.in/)">Developer Portfolio\</a>
+\</p>
+
+> **Project Status:** Academic demonstration project. The application is deployed for demonstration purposes and is not currently used as an operational college management system. Sample data may be displayed.
 
 ---
 
@@ -21,12 +24,12 @@ Scheduler provides students with a centralised interface to view their weekly cl
 
 ### 🎓 Student Dashboard
 
-- **Weekly Timetable:** View the complete weekly class schedule.
-- **Day-wise Navigation:** Switch between individual days of the week.
+- **Weekly Timetable:** View the weekly class schedule.
+- **Day-wise Navigation:** Switch between individual weekdays.
 - **Class Information:** View subject names, teacher details, timings and classroom numbers.
 - **Events Dashboard:** Browse upcoming academic events and announcements.
 - **Event Filtering:** Filter events by type, subject, title and date.
-- **Responsive Interface:** Access the application from desktop and mobile devices.
+- **Responsive Interface:** Access the application on desktop and mobile devices.
 
 ### 👨‍🏫 Teacher Dashboard
 
@@ -38,11 +41,10 @@ Scheduler provides students with a centralised interface to view their weekly cl
 
 ### 🔔 Push Notifications
 
-- Browser-based push notifications for important academic updates.
+- Browser push notifications for academic updates.
 - Notifications for newly published timetable entries.
 - Notifications for new academic events.
 - Event information including subject, date, time and description.
-- Helps students stay informed without constantly checking the website.
 
 ---
 
@@ -50,56 +52,56 @@ Scheduler provides students with a centralised interface to view their weekly cl
 
 ### 1. Student Dashboard
 
-The student interface provides access to the timetable, events and teacher information.
+The student interface provides access to class schedules, events and teacher information.
 
-<p align="center">
-  <img src="assets/screenshots/timetable.png" width="90%" alt="Weekly Class Timetable">
-</p>
+\<p align="center">
+&#x20; \<img src="assets/screenshots/timetable.png" width="95%" alt="Weekly Class Timetable">
+\</p>
 
 ### 2. Events & Announcements
 
-Students can view upcoming academic events and use available filters to find relevant information.
+Students can browse upcoming academic events and filter information using available filters.
 
-<p align="center">
-  <img src="assets/screenshots/events.png" width="90%" alt="Events Dashboard">
-</p>
+\<p align="center">
+&#x20; \<img src="assets/screenshots/events.png" width="95%" alt="Events Dashboard">
+\</p>
 
 ### 3. Teacher Administration
 
-The teacher dashboard provides tools to publish and manage academic information.
+The teacher dashboard provides tools for publishing and managing academic information.
 
-<p align="center">
-  <img src="assets/screenshots/dashboard.png" width="90%" alt="Teacher Dashboard">
-</p>
+\<p align="center">
+&#x20; \<img src="assets/screenshots/dashboard.png" width="95%" alt="Teacher Dashboard">
+\</p>
 
 ### 4. Teacher Authentication
 
-A dedicated login interface protects access to teacher management features.
+A dedicated login interface for accessing teacher management features.
 
-<p align="center">
-  <img src="assets/screenshots/teacher-login.png" width="75%" alt="Teacher Login">
-</p>
+\<p align="center">
+&#x20; \<img src="assets/screenshots/teacher-login.png" width="80%" alt="Teacher Login">
+\</p>
 
 ### 5. Browser Push Notifications
 
-Students receive notifications about newly added timetable entries and academic events.
+Examples of notifications for newly published timetable entries and academic events.
 
-<p align="center">
-  <img src="assets/screenshots/notifications.png" width="65%" alt="Browser Push Notifications">
-</p>
+\<p align="center">
+&#x20; \<img src="assets/screenshots/notifications.png" width="65%" alt="Browser Push Notifications">
+\</p>
 
 ---
 
 ## 🛠️ Technology Stack
 
-| Technology | Purpose |
-|---|---|
-| HTML5 | Application structure |
-| CSS3 | Styling and responsive layouts |
-| JavaScript | Frontend functionality and interactions |
-| Google Apps Script | Backend logic and data operations |
-| Google Sheets | Data storage and management |
-| Browser Push Notifications | Academic updates and reminders |
+| Technology                | Purpose                           |
+| ------------------------- | --------------------------------- |
+| HTML5                     | Application structure             |
+| CSS3                      | Styling and responsive layouts    |
+| JavaScript                | Frontend functionality            |
+| Google Apps Script        | Backend logic and data operations |
+| Google Sheets             | Data storage and management       |
+| Push Notification Service | Browser notifications             |
 
 ---
 
@@ -109,34 +111,46 @@ Google Sheets is used as the application's data storage layer.
 
 The project organises academic information into separate worksheets.
 
-| Worksheet | Purpose |
-|---|---|
-| `Admins` | Administrator information |
-| `Teachers_BCOMCA` | Teacher records |
-| `Timetable_BCOMCA` | Class timetable entries |
-| `Events_BCOMCA` | Academic events and announcements |
+| Worksheet          | Purpose                           |
+| ------------------ | --------------------------------- |
+| `Admins`           | Administrator information         |
+| `Teachers_BCOMCA`  | Teacher records                   |
+| `Timetable_BCOMCA` | Class timetable entries           |
+| `Events_BCOMCA`    | Academic events and announcements |
 
-### Data Flow
+### Database Overview
+
+\<p align="center">
+&#x20; \<img src="assets/screenshots/database-structure.png" width="100%" alt="Google Sheets Database Structure">
+\</p>
+
+*The screenshot uses demonstration data with sensitive information removed.*
+
+---
+
+## 🔄 Application Architecture
+
+The application uses Google Apps Script as its backend and Google Sheets for data storage.
 
 ```text
-       Student / Teacher
-               |
-               v
-        Web Application
-         HTML / CSS / JS
-               |
-               v
-       Google Apps Script
-          Backend Logic
-               |
-               v
-         Google Sheets
-          Data Storage
-               |
-               v
+        Student / Teacher
+                |
+                v
+         Web Application
+          HTML / CSS / JS
+                |
+                v
+        Google Apps Script
+           Backend Logic
+                |
+                v
+          Google Sheets
+           Data Storage
+                |
+                v
        Updated Application
-               |
-               v
+                |
+                v
        Browser Notifications
 ```
 
@@ -144,48 +158,28 @@ The project organises academic information into separate worksheets.
 
 ## ⚙️ How It Works
 
-1. Students open the web application to access academic information.
+1. Students access the web application to view academic information.
 2. The application retrieves timetable and event information through the backend.
 3. Google Apps Script processes data requests and communicates with Google Sheets.
-4. Teachers use the authenticated dashboard to add or manage academic information.
-5. Browser notifications inform subscribed users about relevant updates.
+4. Teachers use the management dashboard to add or update academic information.
+5. Push notifications communicate relevant timetable and event updates to subscribed users.
 
 ---
 
-## 🚀 Live Application
-
-**Website:** https://smj.pg513.in/
-
-The application is hosted as a publicly accessible web application.
-
----
-
-## 👨‍💻 Development Team
-
-This project was developed collaboratively by:
-
-**Pravin Gaikwad**
-- GitHub: [@pravinga513](https://github.com/pravinga513)
-- Portfolio: [pg513.in](https://pg513.in)
-
-**Abhay Mourya**
-
----
-
-## 🎯 Project Purpose
+## 🎯 Project Objective
 
 The project was developed to simplify academic scheduling and communication within a college environment.
 
-Instead of relying entirely on manually checking timetable updates and event announcements, students can access academic information through a single web application.
+It demonstrates how a lightweight web application can combine frontend technologies, cloud-based backend services and spreadsheet-based data storage to manage academic information.
 
-It also provides teachers with a centralised interface for maintaining schedules and communicating important updates.
+The project also provided practical experience in building a collaborative application with separate student and teacher interfaces.
 
 ---
 
 ## 🔮 Future Improvements
 
-- Role-based access control.
 - Improved authentication and account security.
+- Role-based access control.
 - Individual student timetable personalisation.
 - Automated event reminders.
 - Improved notification preferences.
@@ -194,22 +188,33 @@ It also provides teachers with a centralised interface for maintaining schedules
 
 ---
 
-## 📌 Project Information
+## 👨‍💻 Development Team
 
-| Attribute | Details |
-|---|---|
-| Project | Class Timetable & Event Management System |
-| Application Name | Scheduler |
-| Category | Web Application |
-| Development | Collaborative Academic Project |
-| Institution | S. M. Joshi College, Hadapsar |
-| Live Status | Deployed |
-| Repository | [classManagement](https://github.com/pravinga513/classManagement) |
+This project was developed collaboratively by:
+
+### Pravin Gaikwad
+
+- GitHub: [@pravinga513](https://github.com/pravinga513)
+- Portfolio: [portfolio.pg513.in](https://portfolio.pg513.in/)
+
+### Abhay Mourya
 
 ---
 
-<p align="center">
-  <b>Built to make academic scheduling and communication simpler.</b>
-  <br>
-  Developed by Pravin Gaikwad & Abhay Mourya.
-</p>
+## 📌 Project Information
+
+| Attribute        | Details                                                           |
+| ---------------- | ----------------------------------------------------------------- |
+| Project Name     | Class Timetable & Event Management System                         |
+| Application Name | Scheduler                                                         |
+| Category         | Web Application                                                   |
+| Development Type | Collaborative Academic Project                                    |
+| Institution      | S. M. Joshi College, Hadapsar                                     |
+| Deployment       | Demonstration                                                     |
+| Current Usage    | Not in production                                                 |
+| Repository       | [classManagement](https://github.com/pravinga513/classManagement) |
+| Live Demo        | [smj.pg513.in](https://smj.pg513.in/)                             |
+
+---
+
+\<p align="center">   \<b>Built to make academic scheduling and communication simpler.\</b>   \<br>\<br>   Developed by Pravin Gaikwad & Abhay Mourya.   \<br>   \<a href="[https://portfolio.pg513.in/](https://portfolio.pg513.in/)">PG513 Developer Portfolio\</a> \</p>
