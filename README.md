@@ -1,3 +1,12 @@
+<!-- portfolio
+title: Class Timetable & Event Reminder System
+category: Web application
+badge: 🏆 2nd Place · SM Techno Vanza 2K26
+summary: A college communication platform built with a teammate. Students check class timetables and college events, and get browser push notifications when the schedule changes.
+tags: JavaScript, Google Sheets, Apps Script, OneSignal
+link: https://smj.pg513.in/
+linktext: Visit live site
+-->
 # 📅 Scheduler — Class Timetable & Event Management System
 
 Scheduler is a web-based application developed to simplify class timetable and academic event management for students and faculty.
